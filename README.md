@@ -1,6 +1,6 @@
 <div align="left">
 
-### Hi, I'm yxvwa (`vlagik`)
+### Hi, I'm yxvwa
 
 Independent developer & creator of **[OneviaStudio](https://github.com/OneviaStudio)** — building desktop-grade developer tools, UI frameworks, and visual editors for **Roblox Studio** plugins.
 
