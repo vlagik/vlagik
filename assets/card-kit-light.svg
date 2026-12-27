@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="148" viewBox="0 0 286 148" fill="none" role="img" aria-label="OneviaKit">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="285" height="147" rx="9" fill="#FFFFFF" stroke="#D6D6DD" stroke-width="1" />
+
+  <!-- Top row: badge + arrow -->
+  <rect x="16" y="16" width="94" height="20" rx="4" fill="#F0F0F4" stroke="#D4D4DC" stroke-width="1" />
+  <circle cx="26" cy="26" r="3" fill="#0D8F82" />
+  <text x="35" y="29.5" class="mono" font-size="9.5" font-weight="600" fill="#34343C">Luau UI SDK</text>
+  <text x="270" y="29.5" text-anchor="end" class="mono" font-size="12" fill="#82828E">&#x2192;</text>
+
+  <!-- Title -->
+  <text x="16" y="60" class="sans" font-size="16" font-weight="700" letter-spacing="-0.2" fill="#141417">OneviaKit</text>
+
+  <!-- 2-line description -->
+  <text x="16" y="81" class="sans" font-size="11.5" fill="#5C5C66">Modular UI framework with 6 palettes,</text>
+  <text x="16" y="98" class="sans" font-size="11.5" fill="#5C5C66">Dark/Light themes, nav, settings &amp; i18n.</text>
+
+  <!-- Bottom hairline + meta -->
+  <line x1="16" y1="116" x2="270" y2="116" stroke="#E6E6EC" stroke-width="1" />
+  <text x="16" y="133" class="mono" font-size="10" fill="#82828E">12 Themes</text>
+  <text x="270" y="133" text-anchor="end" class="mono" font-size="10" fill="#34343C">Zero Deps</text>
+</svg>

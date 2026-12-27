@@ -1,38 +1,53 @@
-<div align="left">
+<div align="center">
 
-### Hi, I'm yxvwa
+<a href="https://github.com/OneviaStudio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="yxvwa — Creator of OneviaStudio" width="100%" />
+  </picture>
+</a>
 
-Independent developer & creator of **[OneviaStudio](https://github.com/OneviaStudio)** — building desktop-grade developer tools, UI frameworks, and visual editors for **Roblox Studio** plugins.
+<br />
 
-[![OneviaStudio](https://img.shields.io/badge/Org-OneviaStudio-2B9CFF?style=flat-square&logo=github)](https://github.com/OneviaStudio)
-[![OneviaLink](https://img.shields.io/badge/VS%20Code-OneviaLink-1f6feb?style=flat-square&logo=visualstudiocode)](https://github.com/OneviaStudio/OneviaLink)
-[![Roblox Studio](https://img.shields.io/badge/Platform-Roblox%20Studio-181a20?style=flat-square&logo=roblox)](https://create.roblox.com/)
-
-</div>
-
----
-
-### What I'm Building
-
-| Project | Role |
-| --- | --- |
-| **[OneviaLink](https://github.com/OneviaStudio/OneviaLink)** | Zero-config VS Code extension, native `.rbxmx` compiler (`OneviaCore`), and live Studio ↔ VS Code bridge — no Rojo required. |
-| **OneviaWorkbench** | Embedded in-Studio DevTools (UI Inspector, Tree, Profiler, Command Palette) + **Visual Builder Mode** with live Luau codegen and one-click `i18n` extraction. |
-| **OneviaKit** | Modular Luau UI framework with 6 palettes, instant Dark/Light themes, navigation, settings, and localization. |
-
----
-
-### Tech Stack
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=lua,js,nodejs,html,css,vscode,git,github&theme=dark" alt="Tech Stack" />
+<p align="center">
+  <a href="https://github.com/OneviaStudio/OneviaLink">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-link-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-link-light.svg" />
+      <img src="./assets/card-link-dark.svg" alt="OneviaLink" width="32.4%" />
+    </picture>
+  </a>
+  <a href="https://github.com/OneviaStudio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-workbench-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-workbench-light.svg" />
+      <img src="./assets/card-workbench-dark.svg" alt="OneviaWorkbench" width="32.4%" />
+    </picture>
+  </a>
+  <a href="https://github.com/OneviaStudio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-kit-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-kit-light.svg" />
+      <img src="./assets/card-kit-dark.svg" alt="OneviaKit" width="32.4%" />
+    </picture>
   </a>
 </p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
+  <img src="./assets/overview-dark.svg" alt="Design Principles and Studio Plugins" width="100%" />
+</picture>
 
-### Focus
-- Clean, native-feeling **desktop UI** inside Roblox Studio
-- **Zero-config tooling** and fast build pipelines without heavy runtimes
-- **Visual Builder + declarative markup (OVML)** compiled straight to clean Luau
+<br /><br />
+
+<a href="https://github.com/OneviaStudio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/org-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/org-light.svg" />
+    <img src="./assets/org-dark.svg" alt="Explore OneviaStudio Organization" width="100%" />
+  </picture>
+</a>
+
+</div>

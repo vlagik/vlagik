@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="92" viewBox="0 0 880 92" fill="none" role="img" aria-label="Explore OneviaStudio Organization on GitHub">
+  <defs>
+    
+    <mask id="oneviaMaskOrg_dark" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#fff" />
+      <circle cx="362.1" cy="307.7" r="34.5" fill="#000" />
+      <circle cx="362.1" cy="204.3" r="20.5" fill="#000" />
+    </mask>
+    <pattern id="orgDots_dark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="0.9" fill="#2D2D36" />
+    </pattern>
+    <clipPath id="orgClip_dark">
+      <rect x="0.5" y="0.5" width="879" height="91" rx="10" />
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#orgClip_dark)">
+    <rect x="0" y="0" width="880" height="92" fill="#131316" />
+    <rect x="0" y="0" width="880" height="92" fill="url(#orgDots_dark)" opacity="0.65" />
+
+    <!-- Official OneviaStudio Logo container -->
+    <rect x="22" y="21" width="50" height="50" rx="10" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    
+    <g transform="translate(29, 28) scale(0.07031)">
+      <g mask="url(#oneviaMaskOrg_dark)">
+        <path d="M362.1 307.7 A118 118 0 1 1 362.1 204.3" fill="none" stroke="#E4E6EC" stroke-width="46" stroke-linecap="round" />
+      </g>
+      <circle cx="362.1" cy="307.7" r="42" fill="none" stroke="#E4E6EC" stroke-width="15" />
+      <circle cx="362.1" cy="204.3" r="28" fill="none" stroke="#E4E6EC" stroke-width="15" />
+    </g>
+
+    <!-- Organization Title + Tag + Subtitle -->
+    <text x="88" y="42" class="sans" font-size="17" font-weight="800" letter-spacing="-0.3" fill="#F2F2F4">OneviaStudio</text>
+    <rect x="204" y="27" width="136" height="19" rx="4" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    <text x="272" y="39.5" text-anchor="middle" class="mono" font-size="9.5" fill="#92929A">github.com/OneviaStudio</text>
+    <text x="88" y="63" class="sans" font-size="12" fill="#92929A">Explore the full ecosystem of Roblox Studio plugins, UI SDK, and developer tools.</text>
+
+    <!-- Primary CTA Button -->
+    <rect x="684" y="30" width="174" height="32" rx="7" fill="#E4E6EC" />
+    <text x="771" y="50" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#111114">Explore OneviaStudio &#x2192;</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="91" rx="10" stroke="#2B2B32" stroke-width="1" />
+</svg>

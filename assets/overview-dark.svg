@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="222" viewBox="0 0 880 222" fill="none" role="img" aria-label="Design Principles and Studio Plugins">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="221" rx="10" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+
+  <!-- Header band -->
+  <rect x="1" y="1" width="878" height="36" rx="9" fill="#101012" />
+  <rect x="1" y="24" width="878" height="13" fill="#101012" />
+  <line x1="0" y1="37" x2="880" y2="37" stroke="#2B2B32" stroke-width="1" />
+
+  <!-- Vertical split -->
+  <line x1="440" y1="1" x2="440" y2="221" stroke="#2B2B32" stroke-width="1" />
+
+  <!-- Column titles -->
+  <text x="20" y="23" class="mono" font-size="10.5" font-weight="700" fill="#F2F2F4">DESIGN PRINCIPLES</text>
+  <text x="416" y="23" text-anchor="end" class="mono" font-size="10" fill="#686870">OneviaDesign</text>
+
+  <text x="464" y="23" class="mono" font-size="10.5" font-weight="700" fill="#F2F2F4">STUDIO PLUGINS</text>
+  <text x="860" y="23" text-anchor="end" class="mono" font-size="10" fill="#686870">OneviaStudio</text>
+
+  <!-- Left column (3 principles) -->
+  
+    <text x="20" y="72" class="mono" font-size="10.5" font-weight="700" fill="#686870">01</text>
+    <text x="46" y="72" class="sans" font-size="12.5" font-weight="600" fill="#F2F2F4">Desktop-grade UI in Studio</text>
+    <text x="46" y="88" class="sans" font-size="11" fill="#92929A">Crisp typography, 1px hairlines, and 12 theme tokens.</text>
+    <line x1="20" y1="99" x2="416" y2="99" stroke="#222228" stroke-width="1" />
+
+    <text x="20" y="126" class="mono" font-size="10.5" font-weight="700" fill="#686870">02</text>
+    <text x="46" y="126" class="sans" font-size="12.5" font-weight="600" fill="#F2F2F4">Zero-config workflows</text>
+    <text x="46" y="142" class="sans" font-size="11" fill="#92929A">Create, edit, and hot-reload plugins without heavy toolchains.</text>
+    <line x1="20" y1="153" x2="416" y2="153" stroke="#222228" stroke-width="1" />
+
+    <text x="20" y="180" class="mono" font-size="10.5" font-weight="700" fill="#686870">03</text>
+    <text x="46" y="180" class="sans" font-size="12.5" font-weight="600" fill="#F2F2F4">Visual-to-Code clarity</text>
+    <text x="46" y="196" class="sans" font-size="11" fill="#92929A">Design visually in VBM and compile straight to clean Luau.</text>
+    
+
+  <!-- Right column (3 plugins, 3x3 symmetry) -->
+  
+    <circle cx="470" cy="69" r="3.5" fill="#E59838" />
+    <text x="484" y="72" class="sans" font-size="12.5" font-weight="600" fill="#F2F2F4">SwapMaster</text>
+    <text x="484" y="88" class="sans" font-size="11" fill="#92929A">Batch object replacement, propagation &amp; version history graph.</text>
+    <line x1="464" y1="99" x2="860" y2="99" stroke="#222228" stroke-width="1" />
+
+    <circle cx="470" cy="123" r="3.5" fill="#C084FC" />
+    <text x="484" y="126" class="sans" font-size="12.5" font-weight="600" fill="#F2F2F4">Nodeini</text>
+    <text x="484" y="142" class="sans" font-size="11" fill="#92929A">Procedural node engine for 3D motion, VFX &amp; camera paths.</text>
+    <line x1="464" y1="153" x2="860" y2="153" stroke="#222228" stroke-width="1" />
+
+    <circle cx="470" cy="177" r="3.5" fill="#2DD4BF" />
+    <text x="484" y="180" class="sans" font-size="12.5" font-weight="600" fill="#F2F2F4">Opticore</text>
+    <text x="484" y="196" class="sans" font-size="11" fill="#92929A">Modular optical camera &amp; post-FX layer stack engine.</text>
+    
+</svg>

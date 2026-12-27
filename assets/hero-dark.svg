@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" fill="none" role="img" aria-label="yxvwa — Creator of OneviaStudio">
+  <defs>
+    
+    <mask id="oneviaMaskHero_dark" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#fff" />
+      <circle cx="362.1" cy="307.7" r="34.5" fill="#000" />
+      <circle cx="362.1" cy="204.3" r="20.5" fill="#000" />
+    </mask>
+    <pattern id="wbDots_dark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#2D2D36" />
+    </pattern>
+    <clipPath id="heroClip_dark">
+      <rect x="0.5" y="0.5" width="879" height="247" rx="10" />
+    </clipPath>
+    <clipPath id="sliderTrackClip_dark">
+      <rect x="716" y="112" width="106" height="4" rx="2" />
+    </clipPath>
+    <linearGradient id="waveGrad_dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4E6EC" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#E4E6EC" stop-opacity="0.00" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+      @keyframes selBreathe {
+        0%, 100% { stroke-opacity: 0.95; }
+        50% { stroke-opacity: 0.45; }
+      }
+      @keyframes scanBar {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(62px); }
+      }
+      .breathe { animation: selBreathe 3.2s ease-in-out infinite; }
+      .knobSlide { animation: scanBar 5.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip_dark)">
+    <!-- Base canvas + dot grid -->
+    <rect x="0" y="0" width="880" height="248" fill="#131316" />
+    <rect x="0" y="34" width="880" height="214" fill="url(#wbDots_dark)" />
+
+    <!-- Top OneviaWorkbench Toolbar -->
+    <rect x="0" y="0" width="880" height="34" fill="#101012" />
+    <line x1="0" y1="34" x2="880" y2="34" stroke="#2B2B32" stroke-width="1" />
+
+    <!-- Left: Official OneviaStudio Mono mark + title + Mode + Palette capsule -->
+    <rect x="12" y="7" width="20" height="20" rx="5" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    
+    <g transform="translate(14, 9) scale(0.03125)">
+      <g mask="url(#oneviaMaskHero_dark)">
+        <path d="M362.1 307.7 A118 118 0 1 1 362.1 204.3" fill="none" stroke="#E4E6EC" stroke-width="46" stroke-linecap="round" />
+      </g>
+      <circle cx="362.1" cy="307.7" r="42" fill="none" stroke="#E4E6EC" stroke-width="15" />
+      <circle cx="362.1" cy="204.3" r="28" fill="none" stroke="#E4E6EC" stroke-width="15" />
+    </g>
+    <text x="40" y="21" class="sans" font-size="11.5" font-weight="700" fill="#F2F2F4">yxvwa</text>
+    <text x="80" y="21" class="mono" font-size="10.5" fill="#686870">/ OneviaStudio</text>
+
+    <!-- Mode pill -->
+    <rect x="184" y="7" width="96" height="20" rx="5" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    <text x="232" y="20.5" text-anchor="middle" class="mono" font-size="10" fill="#C8C8CE">Mode: Builder</text>
+
+    <!-- Palette dots capsule (Mono selected) -->
+    <rect x="288" y="7" width="122" height="20" rx="5" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    <circle cx="301" cy="17" r="3" fill="#1898EB" />
+    <circle cx="314" cy="17" r="3" fill="#E6482E" />
+    <circle cx="327" cy="17" r="3" fill="#E59838" />
+    <circle cx="340" cy="17" r="3" fill="#4C8DFF" />
+    <circle cx="353" cy="17" r="4.8" fill="none" stroke="#E4E6EC" stroke-width="1.2" />
+    <circle cx="353" cy="17" r="2.7" fill="#E4E6EC" />
+    <circle cx="366" cy="17" r="3" fill="#14B8A6" />
+    <text x="379" y="20.5" class="mono" font-size="9.5" fill="#92929A">Mono</text>
+
+    <!-- Right: Native OneviaWorkbench dock buttons (>_ | Profiler | Trace | Tree) -->
+    <!-- >_ Command Palette -->
+    <rect x="612" y="7" width="26" height="20" rx="5" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    <text x="625" y="20.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#92929A">&gt;_</text>
+
+    <!-- Profiler (left dock icon) -->
+    <rect x="644" y="7" width="76" height="20" rx="5" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    <rect x="652" y="12" width="10" height="10" rx="1.8" stroke="#92929A" stroke-width="1.1" fill="none" />
+    <rect x="653" y="13" width="3" height="8" rx="0.8" fill="#92929A" />
+    <text x="668" y="20.5" class="sans" font-size="10" font-weight="600" fill="#C8C8CE">Profiler</text>
+
+    <!-- Trace (bottom dock icon) -->
+    <rect x="726" y="7" width="68" height="20" rx="5" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    <rect x="734" y="12" width="10" height="10" rx="1.8" stroke="#92929A" stroke-width="1.1" fill="none" />
+    <rect x="735" y="18" width="8" height="3" rx="0.8" fill="#92929A" />
+    <text x="750" y="20.5" class="sans" font-size="10" font-weight="600" fill="#C8C8CE">Trace</text>
+
+    <!-- Tree (right dock icon) -->
+    <rect x="800" y="7" width="66" height="20" rx="5" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    <rect x="808" y="12" width="10" height="10" rx="1.8" stroke="#92929A" stroke-width="1.1" fill="none" />
+    <rect x="814" y="13" width="3" height="8" rx="0.8" fill="#92929A" />
+    <text x="824" y="20.5" class="sans" font-size="10" font-weight="600" fill="#C8C8CE">Tree</text>
+
+    <!-- LEFT CONTENT -->
+    <text x="34" y="88" class="sans" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#F2F2F4">yxvwa</text>
+    <rect x="148" y="68" width="106" height="21" rx="5" fill="#1F1F24" stroke="#32323B" stroke-width="1" />
+    <text x="201" y="82" text-anchor="middle" class="mono" font-size="10.5" fill="#92929A">@OneviaStudio</text>
+
+    <text x="34" y="118" class="sans" font-size="13.5" font-weight="500" fill="#C8C8CE">Creator &amp; UI Systems Designer for Roblox Studio.</text>
+    <text x="34" y="140" class="sans" font-size="12.5" fill="#92929A">Designing desktop-grade developer tools, modular UI frameworks,</text>
+    <text x="34" y="158" class="sans" font-size="12.5" fill="#92929A">and visual builders with zero-config workflows.</text>
+
+    <!-- Single primary CTA pill + quiet mono metadata (no fake buttons) -->
+    <rect x="34" y="182" width="134" height="28" rx="6" fill="#E4E6EC" />
+    <text x="101" y="200" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#111114">OneviaStudio &#x2192;</text>
+
+    <text x="182" y="200" class="mono" font-size="10.5" fill="#686870">Roblox Studio  &#x00B7;  VS Code  &#x00B7;  UI Systems</text>
+
+    <!-- RIGHT: Mini OneviaWorkbench / Visual Builder Preview Card -->
+    <rect x="536" y="52" width="314" height="176" rx="8" fill="#19191D" stroke="#2B2B32" stroke-width="1" />
+    <!-- Mini card header -->
+    <rect x="536" y="52" width="314" height="26" rx="8" fill="#101012" />
+    <rect x="536" y="70" width="314" height="8" fill="#101012" />
+    <line x1="536" y1="78" x2="850" y2="78" stroke="#2B2B32" stroke-width="1" />
+    <text x="548" y="68.5" class="mono" font-size="10" font-weight="600" fill="#C8C8CE">VisualBuilder &#x00B7; Artboard</text>
+    <text x="838" y="68.5" text-anchor="end" class="mono" font-size="9.5" fill="#32B86D">165 FPS</text>
+
+    <!-- Selected control mockup inside artboard -->
+    <rect x="550" y="92" width="286" height="44" rx="6" fill="#131316" stroke="#E4E6EC" stroke-width="1.2" class="breathe" />
+    <rect x="550" y="81" width="56" height="12" rx="3" fill="#E4E6EC" />
+    <text x="578" y="90" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#111114">SliderRow</text>
+    <text x="562" y="110" class="sans" font-size="11" font-weight="600" fill="#F2F2F4">Precision</text>
+    <text x="562" y="124" class="sans" font-size="9.5" fill="#686870">Live theme-tokenized control</text>
+    <!-- Mini slider track + synchronized fill + animated knob -->
+    <rect x="716" y="112" width="106" height="4" rx="2" fill="#222227" />
+    <g clip-path="url(#sliderTrackClip_dark)">
+      <rect x="636" y="112" width="106" height="4" rx="2" fill="#E4E6EC" opacity="0.55" class="knobSlide" />
+    </g>
+    <circle cx="742" cy="114" r="5" fill="#E4E6EC" class="knobSlide" />
+
+    <!-- Mini Segmented + Toggle row -->
+    <rect x="550" y="144" width="174" height="26" rx="5" fill="#121215" stroke="#2B2B32" stroke-width="1" />
+    <rect x="553" y="147" width="54" height="20" rx="3.5" fill="#222227" />
+    <text x="580" y="160.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#F2F2F4">Mono</text>
+    <text x="637" y="160.5" text-anchor="middle" class="sans" font-size="9.5" fill="#686870">Slate</text>
+    <text x="694" y="160.5" text-anchor="middle" class="sans" font-size="9.5" fill="#686870">Swiss</text>
+
+    <!-- Mini Toggle switch -->
+    <rect x="734" y="144" width="102" height="26" rx="5" fill="#121215" stroke="#2B2B32" stroke-width="1" />
+    <text x="744" y="160.5" class="mono" font-size="9.5" fill="#92929A">Auto</text>
+    <rect x="794" y="149" width="32" height="16" rx="8" fill="#E4E6EC" />
+    <circle cx="818" cy="157" r="5.5" fill="#111114" />
+
+    <!-- Mini Frametime waveform footer -->
+    <line x1="550" y1="181" x2="836" y2="181" stroke="#222228" stroke-width="1" />
+    <text x="550" y="195" class="mono" font-size="9" fill="#686870">FRAME TIME</text>
+    <text x="836" y="195" text-anchor="end" class="mono" font-size="9" fill="#92929A">6.1 ms &#x00B7; 0 leaks</text>
+    <path d="M550 218 L570 215 L590 217 L610 212 L630 214 L650 213 L670 209 L690 214 L710 212 L730 215 L750 211 L770 213 L790 210 L810 214 L836 212 L836 222 L550 222 Z" fill="url(#waveGrad_dark)" />
+    <path d="M550 218 L570 215 L590 217 L610 212 L630 214 L650 213 L670 209 L690 214 L710 212 L730 215 L750 211 L770 213 L790 210 L810 214 L836 212" stroke="#E4E6EC" stroke-width="1.3" fill="none" stroke-linejoin="round" />
+  </g>
+
+  <!-- Outer 1px border -->
+  <rect x="0.5" y="0.5" width="879" height="247" rx="10" stroke="#2B2B32" stroke-width="1" />
+</svg>
